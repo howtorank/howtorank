@@ -1,0 +1,7 @@
+{
+  "homepage_words": 5250,
+  "missing_local_files": [],
+  "optimized_banners": 17,
+  "browser_test": "BLOCKED_BY_ADMINISTRATOR: local HTTP and file URLs",
+  "javascript_syntax": "PASS"
+}
