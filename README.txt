@@ -1,5 +1,1 @@
-HOWTORANK.SITE — STATIC WEBSITE
-Extract ZIP and upload all contents (not enclosing folder) to the repository root. In GitHub Settings > Pages choose Deploy from a branch, main, / (root). Configure custom domain howtorank.site and DNS per GitHub documentation; enable HTTPS. CNAME and .nojekyll included. GitHub Pages restricts primarily commercial sites; verify suitability or use a commercial-friendly static host.
-Contact: info@howtorank.site
-Edit config.js for expiry (UTC assumption, exact official cutoff not confirmed). integrations.js is an optional analytics hook; update privacy policy if enabled. 30 browser utilities; no API keys. HTML whitespace cleaner trims outer whitespace only; CSS whitespace cleaner is conservative, not a full parser. No live scans. Browser test was blocked by environment; test on your own browser before publication. All 17 supplied banners converted to WebP; selected banners placed on pages. Historical offer text remains for reference after expiry; active promotional graphics and coupon block hidden.
-Official source: https://www.cloudways.com/en/promo-code.php
+Upload all contents to repository root. All visible HTML pages have embedded CSS, main JavaScript and images. Open index.html directly after extraction. Keep assets for social sharing and integrations.js for optional analytics. GitHub Pages commercial restrictions apply.
